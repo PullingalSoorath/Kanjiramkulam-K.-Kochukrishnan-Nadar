@@ -6,7 +6,7 @@
 ![Registry](https://img.shields.io/badge/Reg.-553%2F2007-FAF8F4?style=flat-square&labelColor=181614)
 ![Locale](https://img.shields.io/badge/Languages-English%20%7C%20Malayalam-2E4A3E?style=flat-square)
 
-> **Stewardship Note:** Built for **PullingalSoorath** to preserve the life, manuscripts, and publications of **Kanjiramkulam K. Kochukrishnan Nadar (1907–1993)** alongside the **Thanusree Ayurveda Siddha Marma Research, Training & Treatment Centre** in Mulaninna, Thiruvananthapuram.
+> **Stewardship Note:** Built for **Kanjiramkulam K. Kochukrishnan Nadar Charitable Trust** to preserve the life, manuscripts, and publications of **Kanjiramkulam K. Kochukrishnan Nadar (1907–1993)** alongside the **Thanusree Ayurveda Siddha Marma Research, Training & Treatment Centre** in Mulaninna, Thiruvananthapuram.
 
 ---
 
@@ -15,7 +15,7 @@
 - **Bilingual Experience:** English & Malayalam labels tailored to the *Travancore Heritage & Deep Teak* palette (`#FAF8F4`, `#7A491E`, `#1F5A46`).
 - **Publication & Collation Catalog:** Covers the 14-volume corpus, `asset/books` cover scans, and explicit archival verification states (including *Villadichan Pattu* 1945 vs. 1962 notes).
 - **Contact & Stewardship Workspace:** Validates and stores inquiries in Cloud Firestore (`trust_inquiries`) with reference IDs and optional `wa.me` handoff.
-- **Protected `/trustee` Desk:** Firebase Auth (Email/Password + Google) with developer-approval gating (`pullingalsoorath@gmail.com` & `pullingalsoorath.dev@gmail.com`).
+- **Protected `/trustee` Desk:** Firebase Auth (Email/Password + Google) with admin-approval gating 
 
 ---
 
